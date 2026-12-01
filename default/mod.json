@@ -1,17 +1,23 @@
 {
-	"geode": "{{ geode }}",
-	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
-	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "yourname.subframe-input",
+  "name": "Subframe Input",
+  "version": "v0.1.0",
+  "developer": "grey55527",
+  "description": "Sub-frame input timing for mobile, with wave spam assist.",
+  "settings": {
+    "enabled": { "type": "bool", "name": "Enable subframe inputs", "default": true },
+    "spam-assist": {
+      "type": "bool",
+      "name": "Spam assist",
+      "description": "Guarantees quick taps register for at least one physics sub-step.",
+      "default": true
+    }
+  }
 }
